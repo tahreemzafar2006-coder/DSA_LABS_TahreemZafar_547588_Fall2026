@@ -1,0 +1,13 @@
+{
+  "name": "lab14-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generates the CS-250 Lab 14 report as a Word document",
+  "main": "make_report.js",
+  "scripts": {
+    "build": "node make_report.js"
+  },
+  "dependencies": {
+    "docx": "9.21.0"
+  }
+}
